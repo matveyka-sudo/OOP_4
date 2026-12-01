@@ -2,7 +2,7 @@
 #include <figure.h>
 #include <point.h>
 
-class Sector : public Figure {
+class Sector final : public Figure {
 public:
     Sector();
     Sector(double r, double a);

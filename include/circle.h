@@ -2,7 +2,7 @@
 #include <figure.h>
 #include <point.h>
 
-class Circle : public Figure {
+class Circle final : public Figure {
 public:
     Circle() = default;
     Circle(double x);

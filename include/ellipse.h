@@ -2,7 +2,7 @@
 #include <figure.h>
 #include <point.h>
 
-class Ellipse : public Figure {
+class Ellipse final : public Figure {
 public:
     Ellipse(double x, double y);
     Ellipse() = default;
